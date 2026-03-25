@@ -1,0 +1,8 @@
+Prompt 1:
+"Write asyncio-based parallel API calls using aiohttp in Python"
+
+Prompt 2:
+"Add error handling for invalid API responses without crashing program"
+
+Prompt 3:
+"Generate a personalized apology message for delayed delivery due to weather"
